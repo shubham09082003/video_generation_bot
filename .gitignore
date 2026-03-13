@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+output/
+__pycache__/
+*.pyc
+token.json
+client_secret.json
+*.secret
+*.key
